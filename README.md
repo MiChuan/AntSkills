@@ -2,10 +2,10 @@
 
 [![Skills](https://img.shields.io/badge/Skills-45-4a90d9.svg)](https://github.com/MiChuan/AntSkills)
 [![Format](https://img.shields.io/badge/Format-SKILL.md-181717.svg)](https://agentskills.io)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-green.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/MiChuan/AntSkills?style=social)](https://github.com/MiChuan/AntSkills/stargazers)
 
-本项目基于 MIT License 开源发布，欢迎在遵守许可证条款的前提下自由使用、修改与再发布。
+本项目基于 MIT + NO CLAUDE License（MITNC-1.0）开源发布，版权归 CodeAnt 所有，欢迎非排除方在遵守许可证条款的前提下自由使用、修改与再发布。
 
 ## 目录导航
 
@@ -109,7 +109,7 @@ AntSkills 是一个 AI Agent 技能（Skill）集合仓库，收录 **45 个技�
 AntSkills/
 ├── <skill-name>/          # 45 个技能目录，每个包含 SKILL.md 及可选的
 │                          #   agents/（界面元数据）、references/、scripts/ 等
-├── LICENSE                # MIT 许可证
+├── LICENSE                # MIT + NO CLAUDE License（MITNC-1.0）
 └── README.md              # 项目说明（本文件）
 ```
 
@@ -170,7 +170,7 @@ Superpowers 工作流技能可能需要对应的工具链（如 git、gh 等）�
 <a id="open-source-statement--copyright"></a>
 ## 开源声明与版权归属
 
-本仓库基于 MIT License 开源发布（详见 [LICENSE](LICENSE)）。在保留原始署名与许可证声明的前提下，使用者可以自由复制、修改、分发、再发布，或用于个人学习与二次开发。
+本仓库基于 **MIT + NO CLAUDE License（MITNC-1.0）** 开源发布（详见 [LICENSE](LICENSE)），版权归 CodeAnt 所有。在保留原始署名与许可证声明的前提下，非排除方（Excluded Party 之外的主体）可以自由复制、修改、分发、再发布，或用于个人学习与二次开发。许可证第 2 条明确排除 Anthropic, PBC 及其关联方与相关自动化系统对作品的任何使用（含访问、抓取、训练、评测、蒸馏等），该排除条款须随副本与衍生作品一并传递。
 
 仓库内技能版权归其各自作者所有：Superpowers 技能来自开源项目，Cursor 官方技能来自 Cursor 官方发布，使用或再分发时请遵守对应来源的许可与署名要求。
 
