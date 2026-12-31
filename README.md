@@ -1,6 +1,6 @@
 # AntSkills — AI Agent 技能集合
 
-[![Skills](https://img.shields.io/badge/Skills-44-4a90d9.svg)](https://github.com/MiChuan/AntSkills)
+[![Skills](https://img.shields.io/badge/Skills-45-4a90d9.svg)](https://github.com/MiChuan/AntSkills)
 [![Format](https://img.shields.io/badge/Format-SKILL.md-181717.svg)](https://agentskills.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/MiChuan/AntSkills?style=social)](https://github.com/MiChuan/AntSkills/stargazers)
@@ -21,9 +21,9 @@
 <a id="introduction"></a>
 ## 项目简介
 
-AntSkills 是一个 AI Agent 技能（Skill）集合仓库，收录 **44 个技能**，覆盖文档优化、照片出片、工程实践、软件工程工作流与 Cursor 平台自动化等场景。每个技能均为独立目录，遵循 SKILL.md 标准组织，可复制到 Cursor（`.cursor/skills`）、Codex（`~/.codex/skills`）等支持 Agent Skills 的环境中直接使用。
+AntSkills 是一个 AI Agent 技能（Skill）集合仓库，收录 **45 个技能**，覆盖 AI 课程生成、文档优化、照片出片、工程实践、软件工程工作流与 Cursor 平台自动化等场景。每个技能均为独立目录，遵循 SKILL.md 标准组织，可复制到 Cursor（`.cursor/skills`）、Codex（`~/.codex/skills`）等支持 Agent Skills 的环境中直接使用。
 
-技能按来源分为五类：自研文档技能（formalize-readme）、照片出片技能（gpt-image-photo-plays）、工程实践技能（7）、Superpowers 开源工作流（15）与 Cursor 官方技能（20）。
+技能按来源分为六类：AI 课程生成技能（ai-course-generation）、自研文档技能（formalize-readme）、照片出片技能（gpt-image-photo-plays）、工程实践技能（7）、Superpowers 开源工作流（15）与 Cursor 官方技能（20）。
 
 <a id="highlights"></a>
 ## 项目亮点
@@ -31,12 +31,17 @@ AntSkills 是一个 AI Agent 技能（Skill）集合仓库，收录 **44 个技�
 - **标准格式**：全部技能遵循 SKILL.md（YAML frontmatter + Markdown 指令），跨工具可移植
 - **覆盖完整工作流**：从需求探索、计划编写、测试驱动开发、代码评审到文档交付，形成闭环
 - **官方技能内置**：收录 Cursor 官方 20 个技能与 Superpowers 15 个工作流技能，开箱即用
+- **AI 课程生成**：内置 `ai-course-generation`，从 OpenMAIC 仓库提炼 AI 生成课程的全流程：大纲设计、页面法则、口播动作、测验与导出
 - **文档友好**：内置 README 正式化改写技能，可直接用于项目文档优化
 - **照片出片**：内置 GPT-Image 2.5 的十二条局部编辑玩法，提示词可按槽位套用
 - **轻量可裁剪**：每个技能独立目录，按需复制即可，无全局依赖
 
 <a id="features"></a>
 ## 技能分类
+
+### AI 课程生成
+
+- **ai-course-generation** — 用 OpenMAIC 把主题或学习资料生成为可交互的多场景 AI 课程：选择在线体验、本地 CLI、HTTP API 或工作台对话接入，按流水线产出大纲、角色、幻灯片、测验、交互模拟与 PBL 页面，附页面几何与文本高度表、口播可朗读规范与导出格式
 
 ### README 与文档
 
@@ -102,7 +107,7 @@ AntSkills 是一个 AI Agent 技能（Skill）集合仓库，收录 **44 个技�
 
 ```text
 AntSkills/
-├── <skill-name>/          # 44 个技能目录，每个包含 SKILL.md 及可选的
+├── <skill-name>/          # 45 个技能目录，每个包含 SKILL.md 及可选的
 │                          #   agents/（界面元数据）、references/、scripts/ 等
 ├── LICENSE                # MIT 许可证
 └── README.md              # 项目说明（本文件）
@@ -158,6 +163,10 @@ Superpowers 工作流技能可能需要对应的工具链（如 git、gh 等）�
 
 约束句保持原文，只替换 `gpt-image-photo-plays/references/prompts.md` 里标明的槽位（城市、物体、张数、颜色、英文单词）。该技能面向 GPT-Image 2.5，在 ChatGPT 中通过「创建图像」使用。
 
+### 6. ai-course-generation 需要什么环境
+
+不装 OpenMAIC 也能用：技能主文件包含课程设计法则，可直接手写大纲、页面脚本与口播稿。要一键生成完整可播放的课堂，需要 OpenMAIC（Node.js 24+、pnpm 10+、一个可用的 LLM 服务商密钥），或使用 `https://open.maic.chat` 的在线体验（需访问码，每天 10 次）；接入方式与命令见 `ai-course-generation/references/generation-api.md`。
+
 <a id="open-source-statement--copyright"></a>
 ## 开源声明与版权归属
 
@@ -167,9 +176,11 @@ Superpowers 工作流技能可能需要对应的工具链（如 git、gh 等）�
 
 `gpt-image-photo-plays` 的提示词整理自卡兹克、AIZ小朱的文章《我整理了GPT-Image 2.5的12种玩法，希望能承包你的整个假期朋友圈。》（https://mp.weixin.qq.com/s/WeWYRyyAJtdPrErIV7063A）。技能中保留提示词原文并注明出处，文章正文版权归原作者所有。
 
+`ai-course-generation` 的课程设计法则与接口说明提炼自开源项目 [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)（MIT License）的 `skills/` 与 `packages/@openmaic/generation` 提示词，按其许可证条款使用与再分发。
+
 <a id="notes"></a>
 ## 其他说明
 
-- 技能来源：自研文档技能（1）、照片出片技能（1）、工程实践技能（7）、Superpowers 开源工作流（15）、Cursor 官方技能（20）。
+- 技能来源：AI 课程生成技能（1）、自研文档技能（1）、照片出片技能（1）、工程实践技能（7）、Superpowers 开源工作流（15）、Cursor 官方技能（20）。
 - 部分技能保留 Cursor 平台专用 frontmatter 字段，未做改动，以保证在 Cursor 中的原始行为。
 - 各技能目录内附带的 `agents/`、`references/`、`scripts/` 等文件为技能运行所需资源，请随目录一并复制。

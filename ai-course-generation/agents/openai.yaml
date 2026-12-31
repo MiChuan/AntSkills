@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 课程生成（OpenMAIC）"
+  short_description: "把主题或资料生成可交互的多场景 AI 课程，含大纲、页面、测验、口播与导出规范"
+  default_prompt: "使用 $ai-course-generation 把我的主题或资料生成为一节可交互的 AI 课程"
